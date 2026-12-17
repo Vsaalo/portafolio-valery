@@ -46,7 +46,7 @@
 
                 <article class="tarjeta">
                     <h3>Envíame un Mensaje</h3>
-                    <form class="formulario">
+                    <form class="formulario" id="form-contacto" novalidate>
                         <label for="nombre">Nombre completo</label>
                         <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
 
@@ -55,6 +55,38 @@
 
                         <label for="asunto">Asunto</label>
                         <input type="text" id="asunto" name="asunto" required placeholder="Ej. Proyecto web o consulta">
+
+                        <fieldset class="grupo-opciones">
+                            <legend>Tipo de consulta (elige 1 opción)</legend>
+                            <label class="opcion">
+                                <input type="radio" name="motivo" value="Proyecto web" required>
+                                Proyecto web
+                            </label>
+                            <label class="opcion">
+                                <input type="radio" name="motivo" value="Marketing y redes">
+                                Marketing y redes sociales
+                            </label>
+                            <label class="opcion">
+                                <input type="radio" name="motivo" value="Tatuaje o diseño">
+                                Tatuaje o diseño
+                            </label>
+                        </fieldset>
+
+                        <fieldset class="grupo-opciones">
+                            <legend>Servicios de interés (elige al menos 2)</legend>
+                            <label class="opcion">
+                                <input type="checkbox" name="servicios" value="Diseño web">
+                                Diseño web
+                            </label>
+                            <label class="opcion">
+                                <input type="checkbox" name="servicios" value="Edición de video">
+                                Edición de video / TikTok
+                            </label>
+                            <label class="opcion">
+                                <input type="checkbox" name="servicios" value="Publicidad digital">
+                                Publicidad digital
+                            </label>
+                        </fieldset>
 
                         <label for="mensaje">Mensaje</label>
                         <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Escribe tu mensaje aquí..."></textarea>
@@ -66,9 +98,20 @@
         </section>
     </main>
 
+    <div class="modal-fondo" id="modal-alerta" aria-hidden="true">
+        <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+            <button type="button" class="modal-cerrar" id="modal-cerrar" aria-label="Cerrar">&times;</button>
+            <h3 id="modal-titulo">Revisa el formulario</h3>
+            <ul id="modal-lista"></ul>
+            <button type="button" class="boton" id="modal-ok">Ok</button>
+        </div>
+    </div>
+
     <footer>
         <p>&copy; 2026 Valery Salomé Cando Mencias. Todos los derechos reservados.</p>
-        <p>Última actualización: <time datetime="2026-12-01">1 de diciembre de 2026</time></p>
+        <p>Última actualización: <time datetime="2026-12-17">17 de diciembre de 2026</time></p>
     </footer>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
